@@ -79,7 +79,7 @@ Exportación de Datos: El sistema debe permitir descargar reportes de aplicacion
 
  
 
-# ## ### **MoSCoW **
+#  **MoSCoW **
 
 ### ** M - Must Have **
 
