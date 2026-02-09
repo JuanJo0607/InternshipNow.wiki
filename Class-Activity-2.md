@@ -1,7 +1,7 @@
 #  **20 Requisitos funcionales**
  
 
-**Gestión de Usuarios**
+### **Gestión de Usuarios**
 
 Registro de Usuarios: El sistema debe permitir el registro de tres tipos de roles: Estudiante, Empresa y Administrador Universitario. 
 
@@ -13,7 +13,7 @@ Perfil de Empresa: La empresa debe poder crear un perfil corporativo con descrip
 
 Verificación de Cuenta: El sistema debe permitir a la universidad validar que los estudiantes registrados pertenecen activamente a la institución. 
 
-**Gestión de Vacantes y Aplicaciones**
+### **Gestión de Vacantes y Aplicaciones**
 
 Publicación de Ofertas: Las empresas deben poder crear, editar y cerrar ofertas de prácticas especificando requisitos y habilidades deseadas. 
 
@@ -25,7 +25,7 @@ Notificaciones Automatizadas: El sistema debe enviar correos electrónicos autom
 
 Carga de Documentos: El sistema debe permitir la subida y almacenamiento seguro de documentos legales de convenio de prácticas en formato PDF. 
 
-**Sistema de Recomendaciones  **
+### **Sistema de Recomendaciones  **
 
 Matching de Habilidades: El sistema debe calcular un porcentaje de compatibilidad entre el perfil del estudiante y los requisitos de la vacante. 
 
@@ -35,7 +35,7 @@ Recomendación de Candidatos: Las empresas deben recibir una lista de "Candidato
 
 Alertas de Perfil Incompleto: El sistema debe recomendar al estudiante qué habilidades añadir a su perfil para mejorar su compatibilidad con las ofertas actuales. 
 
-**Análisis de Datos y Dashboards **
+### **Análisis de Datos y Dashboards **
 
 Visualización de Métricas (Empresa): El sistema debe mostrar a la empresa gráficos sobre cuántas personas han visto su oferta y cuántas han aplicado. 
 
@@ -45,7 +45,7 @@ Reporte de Habilidades Demandadas: El sistema debe generar un informe de las "To
 
 Seguimiento de Desempeño: Los coordinadores deben poder registrar y visualizar las calificaciones o evaluaciones finales de los practicantes. 
 
-Administración y Mantenimiento 
+### **Administración y Mantenimiento:**
 
 Panel Administrativo (Django Admin): El administrador debe tener acceso al panel interno de Django para gestionar bases de datos de forma directa si es necesario. 
 
@@ -81,7 +81,7 @@ Exportación de Datos: El sistema debe permitir descargar reportes de aplicacion
 
 # ## ### **MoSCoW **
 
-**## M - Must Have  **
+### ** M - Must Have **
 
 Estos son los requisitos críticos sin los cuales el proyecto no tendría sentido. 
 
@@ -97,8 +97,7 @@ Gestión de Aplicaciones: Botón para aplicar y visualización de estados (Pendi
 
 Panel Administrativo: Uso del Django Admin para gestión de la base de datos. 
 
-**## S - Should Have ** 
-
+### ** S - Should Have **
  
 
 Requisitos de alta prioridad que añaden mucho valor, pero el sistema puede arrancar sin ellos. 
@@ -115,7 +114,7 @@ Carga de Documentos: Subida de convenios en PDF.
 
 Buscador Avanzado: Filtros por ubicación, remuneración y modalidad. 
 
-**## C - Could Have ** 
+### ** C - Could Have ** 
 
 Características que mejoran la experiencia (el "extra") si hay tiempo y recursos. 
 
@@ -129,7 +128,7 @@ Alertas de Perfil: Sugerencias al estudiante para mejorar su perfil según la de
 
 Visualización de Métricas (Empresa): Gráficos de vistas y aplicaciones por vacante. 
 
-**## W - Won’t Have 0 **
+### ** W - Won’t Have 0 **
 
 Requisitos que se dejan para el futuro para no sobrecargar el proyecto inicial. 
 
@@ -139,7 +138,7 @@ Reporte de Habilidades Demandadas: Análisis histórico de las "Top 10" habilida
 
 Seguimiento de Desempeño: Calificación final del practicante dentro de la plata 
 
-**###  Integrantes:**
+### ** Integrantes:**
 
 Juan Pablo Posso 
 
