@@ -16,5 +16,5 @@
 
 1. [Class Activity 1](Class-Activity-1)
 2. [Class Activity 2](Class-Activity-2)
-2. [Requirements Prioritization](Requirements Prioritization)
+2. [Requirements Prioritization](Requirements-Prioritization)
 
