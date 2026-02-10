@@ -15,3 +15,4 @@
 ## Class activities
 
 1. [Class Activity 1](Class-Activity-1)
+2. [Class Activity 2](Class-Activity-2)
