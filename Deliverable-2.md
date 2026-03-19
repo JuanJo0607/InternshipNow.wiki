@@ -2,7 +2,7 @@
 <hr>
 <h2>1. Architecture &amp; Data</h2>
 <h3>1.1. Deployment Diagram</h3>
-![01_Vista_Despliegue](https://github.com/user-attachments/assets/1fe85faf-dbcb-440a-9d4b-7f982035849f)
+![alt](![01_Vista_Despliegue](https://github.com/user-attachments/assets/5ca66845-7213-42eb-954e-cf309a8dcbc4))
 
 
 <h3>1.2. Component Diagram</h3>
