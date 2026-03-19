@@ -5,7 +5,7 @@
 <img src="https://github.com/user-attachments/assets/5ca66845-7213-42eb-954e-cf309a8dcbc4" alt="01_Vista_Despliegue">
 
 <h3>1.2. Component Diagram</h3>
-<img src="https://github.com/user-attachments/assets/3edc865f-abc6-4a56-83a3-3d83399bb8b8" alt="02_Diagrama_Componentes">
+<img src="https://github.com/user-attachments/assets/eb38a2f7-c932-4d18-a73a-905d1f441106" alt="02_Diagrama_Componentes">
 
 <h3>1.3. Data Model</h3>
 <img src="https://github.com/user-attachments/assets/66255ee8-f876-4bc7-a8ec-310b76dde95e" alt="03_Modelo_Datos">
