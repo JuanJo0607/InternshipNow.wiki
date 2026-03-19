@@ -2,13 +2,14 @@
 <hr>
 <h2>1. Architecture &amp; Data</h2>
 <h3>1.1. Deployment Diagram</h3>
-&lt;!-- Inserta aquí la imagen del diagrama de despliegue --&gt;
+![01_Vista_Despliegue](https://github.com/user-attachments/assets/1fe85faf-dbcb-440a-9d4b-7f982035849f)
+
 
 <h3>1.2. Component Diagram</h3>
-&lt;!-- Inserta aquí la imagen del diagrama de componentes --&gt;
+![02_Diagrama_Componentes](https://github.com/user-attachments/assets/3edc865f-abc6-4a56-83a3-3d83399bb8b8)
 
 <h3>1.3. Data Model</h3>
-&lt;!-- Inserta aquí la imagen del modelo relacional --&gt;
+![03_Modelo_Datos](https://github.com/user-attachments/assets/66255ee8-f876-4bc7-a8ec-310b76dde95e)
 
 <hr>
 <h2>2. Mockups</h2>
