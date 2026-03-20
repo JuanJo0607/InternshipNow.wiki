@@ -41,9 +41,8 @@ python manage.py runserver
 </code></pre>
 <hr>
 <h2>4. Video</h2>
-&lt;!-- Inserta aquí el enlace al video --&gt;
 <ul>
-<li><strong>Video:</strong> <a href="https://claude.ai/chat/url-del-video">InternshipNow Sprint 2</a></li>
+<li><strong>Video:</strong> <a href="https://eafit-my.sharepoint.com/:v:/g/personal/jjrestrepc_eafit_edu_co/IQBaBGWi_fYvQIuw84nx5l8gATpVuN8qaic0wGUldfGI9Ak?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=VgCgwR">InternshipNow Sprint 2</a></li>
 </ul>
 <hr>
 <h2>5. Project Management</h2>
