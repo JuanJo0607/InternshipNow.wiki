@@ -45,71 +45,7 @@ python manage.py runserver
 <li><strong>Video:</strong> <a href="https://eafit-my.sharepoint.com/:v:/g/personal/jjrestrepc_eafit_edu_co/IQBaBGWi_fYvQIuw84nx5l8gATpVuN8qaic0wGUldfGI9Ak?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=VgCgwR">InternshipNow Sprint 2</a></li>
 </ul>
 <hr>
-<h2>5. Project Management</h2>
 
-## 1. Architecture & Data
-
-### 1.1. Deployment Diagram
-
-<!-- Inserta aquí la imagen del diagrama de despliegue -->
-<!-- Ejemplo: ![Deployment Diagram](url-de-la-imagen) -->
-
-### 1.2. Component Diagram
-
-<!-- Inserta aquí la imagen del diagrama de componentes -->
-<!-- Ejemplo: ![Component Diagram](url-de-la-imagen) -->
-
-### 1.3. Data Model
-
-<!-- Inserta aquí la imagen del modelo relacional -->
-<!-- Ejemplo: ![Data Model](url-de-la-imagen) -->
-
----
-
-## 2. Mockups
-
-<!-- Inserta aquí las imágenes de los mockups de los requisitos del Sprint 2 -->
-<!-- Ejemplo: ![Mockup - Student Offers](url-de-la-imagen) -->
-
----
-
-## 3. Repository
-
-- **Repository:** [[InternshipNow](https://github.com/JuanJo0607/InternshipNow)](https://github.com/JuanJo0607/InternshipNow)
-
-### Running the project
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/JuanJo0607/InternshipNow.git
-cd InternshipNow
-
-# 2. Create and activate virtual environment
-python3 -m venv .venv
-source .venv/bin/activate  # Linux/Mac
-.venv\Scripts\activate     # Windows
-
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. Apply migrations
-python manage.py migrate
-
-# 5. Load test data (optional)
-python manage.py loaddata internshipApp/fixtures/test_users.json
-
-# 6. Run the server
-python manage.py runserver
-```
-
----
-
-## 4. Video
-
-<!-- Inserta aquí el enlace al video -->
-- **Video:** [[InternshipNow Sprint 2](https://claude.ai/chat/url-del-video)](url-del-video)
-
----
 
 ## 5. Project Management
 
