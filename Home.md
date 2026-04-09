@@ -17,5 +17,6 @@
 
 1. [Product Vision Board](Class-Activity-1)
 2. [Class Activity 2](Class-Activity-2)
-2. [Requirements Prioritization](Requirements-Prioritization)
+3. [Requirements Prioritization](Requirements-Prioritization)
+4. [Class Activity 3](Logo-Eslogan)
 
