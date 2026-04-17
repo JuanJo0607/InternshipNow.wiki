@@ -5,10 +5,11 @@
 3. [Deliverable 3: MVP](Deliverable-3)
 
 ## Reports
-
+## Deliverable 3
 ### Weekly meetings
 
-1. [Weekly 1: 2024-01-30](Weekly-1-2024-01-30) (PRUEBA)
+1. [Meet 1: 2026-03-20](Meet 1: 2026-03-20)
+2. [Meet 2:
 
 ### Retrospective
 
