@@ -1,4 +1,5 @@
 2. [[Meet 2]] - 2026-03-27
+<img width="1600" height="600" alt="image" src="https://github.com/user-attachments/assets/9aa5c006-418b-4702-bcf8-408f9ca19127" />
 ## **SEMANA 2** (23-29 de Marzo)
 
 ###  **Qué debemos seguir haciendo**
@@ -28,4 +29,4 @@
 - Hacer backend de matching sin saber exactamente qué espera el frontend
 - Dejar US-16 (estado de aplicación) para el final - es bloqueante
 - Ignorar que US-09 (notificaciones) requiere integración con matching de US-12/US-13
-<img width="1600" height="600" alt="image" src="https://github.com/user-attachments/assets/9aa5c006-418b-4702-bcf8-408f9ca19127" />
+
