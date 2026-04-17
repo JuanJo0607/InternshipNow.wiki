@@ -28,7 +28,7 @@ Meet 1 - 2026-03-20
 # Primera reunion con el equipo de gestion de proyectos
 <img width="45%" height="600" alt="image" src="https://github.com/user-attachments/assets/48fe9592-a0c3-4524-a887-6347bf1741c7" > <img width="45%" height="600" alt="image" src="https://github.com/user-attachments/assets/3f0d38a1-6620-4934-ae82-254efee10cd5" />
 
-Habiamos presentado inconvenientes con el equipo de gestion de proyectos y esta fue nuestra primera reunion
-
+**Habiamos presentado inconvenientes con el equipo de gestion de proyectos y esta fue nuestra primera reunión**
+- La reunión fue para dar contexto de nuestro proyecto e informarles lo que hicimos en la entrega 2
 
 
