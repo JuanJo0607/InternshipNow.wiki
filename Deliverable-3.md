@@ -3,14 +3,15 @@
 <hr>
 <h2>1. Architecture &amp; Data</h2>
 <h3>1.1. Deployment Diagram</h3>
-(<img width="1381" height="901" alt="01_Vista_Despliegue_S2" src="https://github.com/user-attachments/assets/8a997f71-e1ee-4aa9-8dc7-861e3d0eadb6" />)
-&lt;!-- Ejemplo: ![Deployment Diagram](url-de-la-imagen) --&gt;
+<img width="1381" height="901" alt="01_Vista_Despliegue_S2 drawio" src="https://github.com/user-attachments/assets/2eb34726-f96c-4000-badd-1de0172b5cef" />
+
 <h3>1.2. Component Diagram</h3>
-&lt;!-- Inserta aquí la imagen del diagrama de componentes actualizado --&gt;
-&lt;!-- Ejemplo: ![Component Diagram](url-de-la-imagen) --&gt;
+<img width="1401" height="581" alt="02_Diagrama_Componentes_S2 drawio" src="https://github.com/user-attachments/assets/7634c913-ef00-42bf-8124-ca1e9cc98f72" />
+
 <h3>1.3. Data Model</h3>
-&lt;!-- Inserta aquí la imagen del modelo relacional actualizado --&gt;
-&lt;!-- Ejemplo: ![Data Model](url-de-la-imagen) --&gt;
+<img width="1321" height="762" alt="03_Modelo_Datos_S2 (1) drawio" src="https://github.com/user-attachments/assets/072f8eed-d93a-4e72-9d1a-8318cb028db9" />
+
+
 <hr>
 <h2>2. Corporate Image</h2>
 <h3>Logo</h3>
