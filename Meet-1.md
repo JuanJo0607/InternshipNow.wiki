@@ -26,10 +26,10 @@ Meet 1 - 2026-03-20
 - No validar requisitos de UX antes de codificar frontend (US-15-FE: Dashboard, US-12-FE: Interfaz)
 
 # Primera reunion con el equipo de gestion de proyectos
-<img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/48fe9592-a0c3-4524-a887-6347bf1741c7" />
+<img width="45%" height="600" alt="image" src="https://github.com/user-attachments/assets/48fe9592-a0c3-4524-a887-6347bf1741c7" />
 
 Habiamos presentado inconvenientes con el equipo de gestion de proyectos y esta fue nuestra primera reunion
 
 
-<img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/3f0d38a1-6620-4934-ae82-254efee10cd5" />
+<img width="45%" height="600" alt="image" src="https://github.com/user-attachments/assets/3f0d38a1-6620-4934-ae82-254efee10cd5" />
 
