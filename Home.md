@@ -2,6 +2,7 @@
 
 1. [Deliverable 1: Project definition and Software Requirements Specification](Deliverable-1)
 2. [Deliverable 2: Solution design + Functionality preview](Deliverable-2)
+3. [Deliverable 3: MVP](Deliverable-3)
 
 ## Reports
 
