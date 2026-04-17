@@ -24,3 +24,10 @@ Meet 1 - 2026-03-20
 - Desarrollar frontend sin saber qué data trae el backend
 - Hacer cambios en models sin migración formal
 - No validar requisitos de UX antes de codificar frontend (US-15-FE: Dashboard, US-12-FE: Interfaz)
+
+# Primera reunion con el equipo de gestion de proyectos
+<img width="943" height="1271" alt="image" src="https://github.com/user-attachments/assets/48fe9592-a0c3-4524-a887-6347bf1741c7" />
+Habiamos presentado inconvenientes con el equipo de gestion de proyectos y esta fue nuestra primera reunion
+
+<img width="534" height="986" alt="image" src="https://github.com/user-attachments/assets/3f0d38a1-6620-4934-ae82-254efee10cd5" />
+
