@@ -6,10 +6,13 @@
 <img src="https://github.com/user-attachments/assets/2eb34726-f96c-4000-badd-1de0172b5cef" alt="Deployment Diagram" style="max-width: 100%; height: auto;" />
 
 <h3>1.2. Component Diagram</h3>
-<img width="1401" height="581" alt="02_Diagrama_Componentes_S2 drawio" src="https://github.com/user-attachments/assets/7634c913-ef00-42bf-8124-ca1e9cc98f72" />
+<img src="https://github.com/user-attachments/assets/7634c913-ef00-42bf-8124-ca1e9cc98f72" alt="Deployment Diagram" style="max-width: 100%; height: auto;" />
+
+
 
 <h3>1.3. Data Model</h3>
-<img width="1321" height="762" alt="03_Modelo_Datos_S2 (1) drawio" src="https://github.com/user-attachments/assets/072f8eed-d93a-4e72-9d1a-8318cb028db9" />
+<img src="https://github.com/user-attachments/assets/072f8eed-d93a-4e72-9d1a-8318cb028db9" alt="Deployment Diagram" style="max-width: 100%; height: auto;" />
+
 
 
 <hr>
