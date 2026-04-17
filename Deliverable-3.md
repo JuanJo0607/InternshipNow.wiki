@@ -3,7 +3,7 @@
 <hr>
 <h2>1. Architecture &amp; Data</h2>
 <h3>1.1. Deployment Diagram</h3>
-<img width="1381" height="901" alt="01_Vista_Despliegue_S2 drawio" src="https://github.com/user-attachments/assets/2eb34726-f96c-4000-badd-1de0172b5cef" />
+<img src="https://github.com/user-attachments/assets/2eb34726-f96c-4000-badd-1de0172b5cef" alt="Deployment Diagram" style="max-width: 100%; height: auto;" />
 
 <h3>1.2. Component Diagram</h3>
 <img width="1401" height="581" alt="02_Diagrama_Componentes_S2 drawio" src="https://github.com/user-attachments/assets/7634c913-ef00-42bf-8124-ca1e9cc98f72" />
