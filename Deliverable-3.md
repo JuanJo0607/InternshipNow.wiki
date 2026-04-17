@@ -3,7 +3,7 @@
 <hr>
 <h2>1. Architecture &amp; Data</h2>
 <h3>1.1. Deployment Diagram</h3>
-&lt;!-- Inserta aquí la imagen del diagrama de despliegue actualizado --&gt;
+&lt;!-- <img width="1381" height="901" alt="01_Vista_Despliegue_S2" src="https://github.com/user-attachments/assets/5dbf4526-e7af-4a12-9176-622f07a03815" /> --&gt;
 &lt;!-- Ejemplo: ![Deployment Diagram](url-de-la-imagen) --&gt;
 <h3>1.2. Component Diagram</h3>
 &lt;!-- Inserta aquí la imagen del diagrama de componentes actualizado --&gt;
