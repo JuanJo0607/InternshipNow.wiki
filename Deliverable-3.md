@@ -156,8 +156,7 @@ python manage.py runserver
 
 ## 4. Video
 
-- **Video:** [[InternshipNow – Deliverable 3](https://eafit-my.sharepoint.com/:v:/g/personal/jjrestrepc_eafit_edu_co/IQDJyGMvtA2xRYe_e6vZ3QI3AYogdZ5_ImbNepirVR1HXjA?e=IHEj0I
-)
+[Video:](https://eafit-my.sharepoint.com/:v:/g/personal/jjrestrepc_eafit_edu_co/IQDJyGMvtA2xRYe_e6vZ3QI3AevFoczhLhMHLRdxCjjv5QE?e=TQ0GmK)
 
 ---
 
