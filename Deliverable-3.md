@@ -156,8 +156,8 @@ python manage.py runserver
 
 ## 4. Video
 
-<!-- Inserta aquí el enlace al video -->
-- **Video:** [[InternshipNow – Deliverable 3](https://claude.ai/chat/url-del-video)](url-del-video)
+- **Video:** [[InternshipNow – Deliverable 3](https://eafit-my.sharepoint.com/:v:/g/personal/jjrestrepc_eafit_edu_co/IQDJyGMvtA2xRYe_e6vZ3QI3AYogdZ5_ImbNepirVR1HXjA?e=IHEj0I
+)
 
 ---
 
