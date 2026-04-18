@@ -100,6 +100,7 @@ https://eafit-my.sharepoint.com/:v:/g/personal/jjrestrepc_eafit_edu_co/IQDJyGMvt
 <h3>5.1. Backlog</h3>
 [Vínculo al Backlog](https://github.com/users/JuanJo0607/projects/1)
 <h3>5.2. Weekly Meetings</h3>
+LAs evidencias de las weekly Meeting se encuentran en la wiki.
 <h4>Week 1 – [Fecha]</h4>
 
 Member | What did you do last week? | What are you going to do this week? | Any obstacles?
