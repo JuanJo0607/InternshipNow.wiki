@@ -54,15 +54,12 @@
 <hr>
 
 <h2>2. System Design</h2>
-
 <h3>2.1. Deployment View</h3>
-<img src="REEMPLAZAR_URL_DEPLOYMENT" alt="Deployment Diagram" style="max-width: 100%; height: auto;" />
-
+<img alt="Deployment Diagram" src="https://github.com/user-attachments/assets/af4d1c7a-e9d5-4830-a075-9fa12c5ba762" style="max-width: 100%; height: auto;" />
 <h3>2.2. Implementation View</h3>
-<img src="REEMPLAZAR_URL_COMPONENTS" alt="Component Diagram" style="max-width: 100%; height: auto;" />
-
+<img alt="Component Diagram" src="https://github.com/user-attachments/assets/aca90046-3b0e-4883-a0d3-ba37715a2c78" style="max-width: 100%; height: auto;" />
 <h3>2.3. Data Model</h3>
-<img src="REEMPLAZAR_URL_DATAMODEL" alt="Data Model" style="max-width: 100%; height: auto;" />
+<img alt="Data Model" src="https://github.com/user-attachments/assets/b0ddd455-2eeb-4a3a-a035-13d1f233f952" style="max-width: 100%; height: auto;" />
 
 <hr>
 
