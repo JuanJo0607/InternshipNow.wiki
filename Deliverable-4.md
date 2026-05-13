@@ -14,26 +14,43 @@
 </tr>
 </thead>
 <tbody>
-<tr><td>FR-01</td><td>A user must be able to register in the system as a student or company.</td><td>Yes</td><td>Sprint 1</td></tr>
-<tr><td>FR-02</td><td>A registered user must be able to log in to the system.</td><td>Yes</td><td>Sprint 1</td></tr>
-<tr><td>FR-03</td><td>A student must be able to view and edit their profile (personal information, university, career, skills, bio, CV).</td><td>Yes</td><td>Sprint 1</td></tr>
-<tr><td>FR-04</td><td>A company must be able to view and edit their profile (name, industry, description).</td><td>Yes</td><td>Sprint 1</td></tr>
-<tr><td>FR-05</td><td>An administrator must be able to verify a student's identity.</td><td>Yes</td><td>Sprint 1</td></tr>
-<tr><td>FR-06</td><td>A company must be able to create an internship offer.</td><td>Yes</td><td>Sprint 2</td></tr>
-<tr><td>FR-07</td><td>A student must be able to view available internship offers.</td><td>Yes</td><td>Sprint 2</td></tr>
-<tr><td>FR-08</td><td>A student must be able to apply to an internship offer.</td><td>Yes</td><td>Sprint 2</td></tr>
-<tr><td>FR-09</td><td>The system must send real-time notifications to users via WebSocket.</td><td>Yes</td><td>Sprint 2</td></tr>
-<tr><td>FR-10</td><td>A student must be able to upload their CV in PDF format.</td><td>Yes</td><td>Sprint 2</td></tr>
-<tr><td>FR-11</td><td>The system must match students with offers based on skills.</td><td>Yes</td><td>Sprint 3</td></tr>
-<tr><td>FR-12</td><td>The system must calculate and display a match score between a student and an offer.</td><td>Yes</td><td>Sprint 3</td></tr>
-<tr><td>FR-13</td><td>A company must be able to rank candidates for an offer based on their match score.</td><td>Yes</td><td>Sprint 3</td></tr>
-<tr><td>FR-14</td><td>The system must expose a profile status API endpoint.</td><td>Yes</td><td>Sprint 3</td></tr>
-<tr><td>FR-15</td><td>A company must be able to view metrics about their offers (views, applications, skills demanded).</td><td>Yes</td><td>Sprint 3</td></tr>
-<tr><td>FR-16</td><td> </td><td> </td><td> </td></tr>
-<tr><td>FR-17</td><td> </td><td> </td><td> </td></tr>
+<!-- Sprint 1 -->
+<tr><td>US-01</td><td>User registration with roles</td><td>Yes</td><td>Sprint 1</td></tr>
+<tr><td>US-02</td><td>User authentication</td><td>Yes</td><td>Sprint 1</td></tr>
+<tr><td>US-03</td><td>Student profile management</td><td>Yes</td><td>Sprint 1</td></tr>
+<tr><td>US-04</td><td>Company profile management</td><td>Yes</td><td>Sprint 1</td></tr>
+<tr><td>US-19</td><td>System administration via Django Admin</td><td>Yes</td><td>Sprint 1</td></tr>
+<!-- Sprint 2 -->
+<tr><td>US-05</td><td>Student account verification</td><td>Yes</td><td>Sprint 2</td></tr>
+<tr><td>US-06</td><td>Internship offer publication and management</td><td>Yes</td><td>Sprint 2</td></tr>
+<tr><td>US-07</td><td>Advanced internship search</td><td>Yes</td><td>Sprint 2</td></tr>
+<tr><td>US-08</td><td>Internship application and status tracking</td><td>Yes</td><td>Sprint 2</td></tr>
+<tr><td>US-10</td><td>Legal document upload (PDF)</td><td>Yes</td><td>Sprint 2</td></tr>
+<tr><td>US-11</td><td>Skills-based matching calculation</td><td>Yes</td><td>Sprint 2</td></tr>
+<!-- Sprint 3 -->
+<tr><td>US-09</td><td>Automated preselection notifications</td><td>Yes</td><td>Sprint 3</td></tr>
+<tr><td>US-12</td><td>Personalized internship suggestions</td><td>Yes</td><td>Sprint 3</td></tr>
+<tr><td>US-12-FE</td><td>Suggestions visualization interface</td><td>Yes</td><td>Sprint 3</td></tr>
+<tr><td>US-13</td><td>Candidate recommendation for companies</td><td>Yes</td><td>Sprint 3</td></tr>
+<tr><td>US-13-FE</td><td>Suggested candidates panel</td><td>Yes</td><td>Sprint 3</td></tr>
+<tr><td>US-14</td><td>Incomplete profile alerts</td><td>Yes</td><td>Sprint 3</td></tr>
+<tr><td>US-16</td><td>Application status update by companies</td><td>Yes</td><td>Sprint 3</td></tr>
+<tr><td>US-16-FE</td><td>Application status and feedback control</td><td>Yes</td><td>Sprint 3</td></tr>
+<!-- Sprint 4 -->
+<tr><td>US-15</td><td>Company metrics visualization</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-15-FE</td><td>Analytics dashboard</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-17</td><td>Most demanded skills report</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-17-FE</td><td>Most Demanded Skills Report Interface</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-18</td><td>Internship performance tracking</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-18-FE</td><td>Internship Performance Tracking Interface</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-20</td><td>Data export for audits</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-20-FE</td><td>Data Export Interface</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-21</td><td>Career-based profile and offer filtering</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-21-FE</td><td>Career-Based Profile and Offer Filtering Interface</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-09-FE</td><td>Real-time notifications center</td><td>Yes</td><td>Sprint 4</td></tr>
+<tr><td>US-14-FE</td><td>Profile completion progress banner</td><td>Yes</td><td>Sprint 4</td></tr>
 </tbody>
 </table>
-
 <hr>
 
 <h2>2. System Design</h2>
