@@ -9,13 +9,13 @@
 ## Deliverable 3
 ### Weekly meetings
 
-1. [[Meet 1 Sprint 3]] - 20-03-2026
-2. [[Meet 2 Sprint 3]] - 27-03-2026
-3. [[Meet 3 Sprint 3]] - 10-04-2026
-4. [[Meet 4 Sprint 3]] - 17-042026
+1. [[Meeting 1 Sprint 3]] - 20-03-2026
+2. [[Meeting 2 Sprint 3]] - 27-03-2026
+3. [[Meeting 3 Sprint 3]] - 10-04-2026
+4. [[Meeting 4 Sprint 3]] - 17-042026
 
-1. [[Meet 1 Sprint 4]] - 05-05-2026
-2. [[Meet 2 Sprint 4]] - 12-05-2026
+1. [[Meeting 1 Sprint 4]] - 05-05-2026
+2. [[Meeting 2 Sprint 4]] - 12-05-2026
 
 
 ## Class activities
