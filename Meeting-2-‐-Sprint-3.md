@@ -1,4 +1,4 @@
-2. Meeting 2 27-03-2026
+2. Meeting 2 - 27-03-2026
 <img width="1600" height="600" alt="image" src="https://github.com/user-attachments/assets/9aa5c006-418b-4702-bcf8-408f9ca19127" />
 ## **SEMANA 2** (23-29 de Marzo)
 
