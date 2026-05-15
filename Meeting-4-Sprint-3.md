@@ -1,4 +1,4 @@
-1. [[Meet 4]] - 2026-04-17
+1. [[Meeting 4]] - 17-04-2026
 
 <img width="1600" height="600" alt="image" src="https://github.com/user-attachments/assets/ee572e7a-1098-4402-bc1f-a39bed207609" />
 
