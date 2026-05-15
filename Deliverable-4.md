@@ -81,11 +81,35 @@
 </tr>
 </thead>
 <tbody>
-<tr><td> </td><td> </td><td> </td></tr>
-<tr><td> </td><td> </td><td> </td></tr>
-<tr><td> </td><td> </td><td> </td></tr>
-<tr><td> </td><td> </td><td> </td></tr>
-<tr><td> </td><td> </td><td> </td></tr>
+<tr>
+<td>Users highlighted that the registration and authentication process was intuitive and easy to complete.</td>
+<td>No additional improvements were suggested by the evaluators.</td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>The internship search and filtering features were considered clear and efficient for finding relevant opportunities.</td>
+<td>No improvement action required at this stage.</td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>Reviewers found the internship application tracking and notification system useful and easy to understand.</td>
+<td>No additional usability changes were proposed.</td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>The dashboards and analytics interfaces were perceived as visually organized and user-friendly.</td>
+<td>No further modifications suggested by the reviewers.</td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>Overall, the platform was considered intuitive, consistent, and easy to navigate for both students and companies.</td>
+<td>Continue maintaining the current usability standards in future iterations.</td>
+<td>Yes</td>
+</tr>
 </tbody>
 </table>
 
@@ -133,5 +157,11 @@ python manage.py runserver
 <p><a href="https://github.com/users/JuanJo0607/projects/1">Vínculo al Backlog</a></p>
 
 <h3>6.2. Weekly Meetings</h3>
-<p>Las evidencias de las Weekly Meetings se encuentran en la wiki.</p>
+<h4>1st Meeting 05-05-2026</h4>
+<img width="1600" height="919" alt="image" src="https://github.com/user-attachments/assets/bd152fdb-2a37-42d4-b98c-6032cf5f63df" />
+
+<h4>2nd Meeting 12-05-2026</h4>
+<img width="1647" height="955" alt="image" src="https://github.com/user-attachments/assets/783b7f27-154e-4b74-a97b-e1a52fd25e4e" />
+
+
 
