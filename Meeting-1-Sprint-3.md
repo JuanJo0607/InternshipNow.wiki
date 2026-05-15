@@ -1,4 +1,4 @@
-Meeting 1 - 2026-03-20
+Meeting 1 - 20-03-2026
 <img width="1600" height="600" alt="image" src="https://github.com/user-attachments/assets/cdd77661-0682-4a1a-a414-e58b370e2b77" />
 ## **SEMANA 1** (16-22 de Marzo)
 
