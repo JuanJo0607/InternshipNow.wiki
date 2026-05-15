@@ -55,11 +55,18 @@
 
 <h2>2. System Design</h2>
 <h3>2.1. Deployment View</h3>
-<img alt="Deployment Diagram" src="https://github.com/user-attachments/assets/af4d1c7a-e9d5-4830-a075-9fa12c5ba762" style="max-width: 100%; height: auto;" />
+<img width="1432" height="686" alt="Vista_Despliegue_S4" src="https://github.com/user-attachments/assets/1a45e5df-d070-4e11-93a4-620c4700c395" />
+
+
+
 <h3>2.2. Implementation View</h3>
-<img alt="Component Diagram" src="https://github.com/user-attachments/assets/aca90046-3b0e-4883-a0d3-ba37715a2c78" style="max-width: 100%; height: auto;" />
+<img width="2181" height="1095" alt="Diagrama_Componentes_S4" src="https://github.com/user-attachments/assets/d5a602e1-9077-41a4-9c57-a7bc2f97d3ea" />
+
+
+
 <h3>2.3. Data Model</h3>
-<img alt="Data Model" src="https://github.com/user-attachments/assets/b0ddd455-2eeb-4a3a-a035-13d1f233f952" style="max-width: 100%; height: auto;" />
+<img width="1012" height="962" alt="Modelo_de_Datos_S4" src="https://github.com/user-attachments/assets/41ab47b1-2e4a-408e-b454-ccd53f775262" />
+
 
 <hr>
 
