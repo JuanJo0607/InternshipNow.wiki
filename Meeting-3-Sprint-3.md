@@ -1,4 +1,4 @@
-3. [[Meeting 3]] - 10-04-2026
+3. Meeting 3 - 10-04-2026
 
 <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/30149c4c-405d-4a66-b5f6-268464286a41" />
 
