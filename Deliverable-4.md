@@ -147,7 +147,7 @@ python manage.py runserver
 <hr>
 
 <h2>5. Video</h2>
-<p>REEMPLAZAR_URL_VIDEO</p>
+[Link to 4th Sprint video ](https://eafit-my.sharepoint.com/:v:/g/personal/jjrestrepc_eafit_edu_co/IQCf83JpdlP0R79skKZLiFi5AZIxORNE2Iy4k6c0Z_ecMn8?e=kta36j)
 
 <hr>
 
