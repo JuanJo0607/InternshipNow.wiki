@@ -147,8 +147,11 @@ python manage.py runserver
 <hr>
 
 <h2>5. Video</h2>
-
-<p><a href=“ https://eafit-my.sharepoint.com/:v:/g/personal/jjrestrepc_eafit_edu_co/IQCf83JpdlP0R79skKZLiFi5AZIxORNE2Iy4k6c0Z_ecMn8?e=kta36j” > Link to 4th Sprint video </a></p>
+<p>
+  <a href="https://eafit-my.sharepoint.com/:v:/g/personal/jjrestrepc_eafit_edu_co/IQCf83JpdlP0R79skKZLiFi5AZIxORNE2Iy4k6c0Z_ecMn8?e=dIOWgw">
+    Ver Video en SharePoint
+  </a>
+</p>
 
 <hr>
 
